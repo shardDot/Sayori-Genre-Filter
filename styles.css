@@ -18,7 +18,7 @@ body {
   flex-direction: column;
   align-items: center;
   width: 400px;
-  height: 450px;
+  height: 510px;
   background-color: rgb(255, 231, 231);
   border-radius: 10px;
   overflow: hidden;
@@ -51,9 +51,19 @@ body {
   background-color: aliceblue;
   border: 1px solid rgb(200, 200, 200);
   border-radius: 8px;
-  margin-top: 20px;
+  margin-block: 20px 10px;
   width: 150px;
   overflow: hidden;
+}
+
+#find-games-btn {
+  background-color: pink;
+  color: #1c1c1c;
+  border: none;
+  padding: 6px 9px;
+  font-weight: 900;
+  border-radius: 4px;
+  margin-top: 10px;
 }
 
 .radio {
@@ -66,7 +76,7 @@ body {
 
 .game-modal {
   width: 400px;
-  height: 450px;
+  height: 510px;
   position: fixed;
   background-color: azure;
   text-align: center;
@@ -79,6 +89,7 @@ body {
   border-radius: 10px;
   overflow: hidden;
   background-color: hwb(271 87% 0%);
+  display: none;
 
   img {
     width: 100px;
@@ -96,11 +107,10 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  margin-top: 115px;
-  height: max-content;
+  margin-top: 150px;
 }
 
-#close-modal {
+#close-modal-btn {
   position: absolute;
   right: 15px;
   top: 15px;
@@ -108,4 +118,5 @@ body {
   width: 20px;
   border-radius: 4px;
   cursor: pointer;
+  font-weight: 500;
 }

@@ -5,8 +5,9 @@ const genresArray = getGenresFromArray(gamesData);
 const genreRadios = document.querySelector(".genre-radios");
 const findBtn = document.querySelector("#find-games-btn");
 const multiplayerCheckbox = document.querySelector("#multiplayer-only-option");
+const gameModal = document.querySelector(".game-modal");
 
-findBtn.addEventListener("click", getMatchingGenre);
+findBtn.addEventListener("click", renderModal);
 
 function getMatchingGenre() {
   if (document.querySelector('input[type="radio"]:checked')) {
@@ -23,14 +24,41 @@ function getMatchingGenre() {
         return game.genre === checkedRadio;
       }
     });
-
-    console.log(filteredGenreArray);
+    return filteredGenreArray;
   }
 }
 
-function getRandomGame() {}
+function getRandomGameObject() {
+  const matchingArray = getMatchingGenre();
+  const randomNumber = Math.floor(Math.random() * matchingArray.length);
+  if (matchingArray.length === 1) {
+    return matchingArray[0];
+  } else {
+    return matchingArray[randomNumber];
+  }
+}
 
-function renderGame() {}
+function renderModal() {
+  console.log(getRandomGameObject());
+  const gameObject = getRandomGameObject();
+  gameModal.innerHTML = `
+    <div class="header header-yuri">
+      <div id="close-modal-btn">X</div>
+      <img src="src/images/yuri.png" alt="" />
+      <h1>E seu jogo ehh</h1>
+    </div>
+    <div class="focus-game-name">
+        <h1>${gameObject.name}</h1>
+    </div>
+  `;
+  gameModal.style.display = "block";
+  const closeModalBtn = document.querySelector("#close-modal-btn");
+  closeModalBtn.addEventListener("click", closeModal);
+}
+
+function closeModal() {
+  gameModal.style.display = "none";
+}
 
 function getGenresFromArray(arr) {
   let tempArray = [];
