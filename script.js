@@ -28,6 +28,10 @@ function getMatchingGenre() {
   }
 }
 
+function getRandomGame() {}
+
+function renderGame() {}
+
 function getGenresFromArray(arr) {
   let tempArray = [];
   for (let game of arr) {

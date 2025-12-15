@@ -10,6 +10,7 @@ body {
   justify-content: center;
   align-items: center;
   font-family: "Outfit";
+  position: relative;
 }
 
 .container {
@@ -25,16 +26,19 @@ body {
 
 .header {
   width: 100%;
-  background-color: rgb(246, 146, 146);
   padding: 20px 40px;
   justify-content: center;
   align-items: center;
   display: flex;
-  color: white;
 
   img {
     width: 100px;
   }
+}
+
+.header-sayori {
+  background-color: rgb(246, 146, 146);
+  color: white;
 }
 
 .controls-container {
@@ -58,4 +62,50 @@ body {
   border-bottom: 1px solid #bcbcbc;
   justify-content: space-between;
   padding: 4px 8px;
+}
+
+.game-modal {
+  width: 400px;
+  height: 450px;
+  position: fixed;
+  background-color: azure;
+  text-align: center;
+  padding: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  margin: auto;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: hwb(271 87% 0%);
+
+  img {
+    width: 100px;
+  }
+}
+
+.header-yuri {
+  background-color: hwb(270 63% 3%);
+  color: white;
+  position: relative;
+  padding-right: 50px;
+}
+
+.focus-game-name {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 115px;
+  height: max-content;
+}
+
+#close-modal {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  background-color: hwb(270 0% 0%);
+  width: 20px;
+  border-radius: 4px;
+  cursor: pointer;
 }
