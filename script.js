@@ -88,5 +88,3 @@ function renderGenresRadios() {
 }
 
 renderGenresRadios();
-
-console.log(genresArray);
